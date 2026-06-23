@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+  <rect width="900" height="650" fill="#efeff1"/>
+  <rect x="70" y="70" width="760" height="510" fill="#dddde1"/>
+  <rect x="130" y="140" width="270" height="360" fill="#f9f9f9"/>
+  <rect x="470" y="185" width="260" height="250" fill="#c8c3bd"/>
+  <circle cx="450" cy="325" r="58" fill="#ffffff" opacity=".85"/>
+  <text x="450" y="545" text-anchor="middle" fill="#20232b" font-family="Arial" font-size="28">YOUR PHOTO</text>
+</svg>

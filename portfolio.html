@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WE ART | Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header portfolio-header">
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" data-i18n="nav.home">Головна</a>
+        <span aria-hidden="true">•</span>
+        <a href="index.html#studio" data-i18n="nav.studio">Про студію</a>
+        <span aria-hidden="true">•</span>
+        <a href="portfolio.html" data-i18n="nav.portfolio">Портфоліо</a>
+      </nav>
+    </header>
+
+    <main class="portfolio-page">
+      <section class="portfolio-section">
+        <div class="portfolio-tabs" aria-label="Portfolio categories">
+          <button type="button" class="is-active" data-i18n="portfolio.tabHouses">Будинки</button>
+          <button type="button" data-i18n="portfolio.tabApartments">Квартири</button>
+          <button type="button" data-i18n="portfolio.tabCommerce">Комерція</button>
+          <button type="button" data-i18n="portfolio.tabRealized">Реалізовані</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <a href="#">
+              <span class="image-wrap"><img src="assets/images/portfolio-01.png" alt="" onerror="this.src='assets/images/project-placeholder.svg'" /></span>
+              <h2 data-i18n="portfolio.houseMain">Будинок</h2>
+            </a>
+          </article>
+          <article class="portfolio-card">
+            <a href="#">
+              <span class="image-wrap"><img src="assets/images/portfolio-02.png" alt="" onerror="this.src='assets/images/project-placeholder.svg'" /></span>
+              <h2 data-i18n="portfolio.cb">“CB”</h2>
+            </a>
+          </article>
+          <article class="portfolio-card">
+            <a href="#">
+              <span class="image-wrap"><img src="assets/images/portfolio-03.png" alt="" onerror="this.src='assets/images/project-placeholder.svg'" /></span>
+              <h2 data-i18n="portfolio.lesia">“Леся”</h2>
+            </a>
+          </article>
+          <article class="portfolio-card">
+            <a href="#">
+              <span class="image-wrap"><img src="assets/images/portfolio-04.png" alt="" onerror="this.src='assets/images/project-placeholder.svg'" /></span>
+              <h2 data-i18n="portfolio.walli">“Воллі”</h2>
+            </a>
+          </article>
+          <article class="portfolio-card">
+            <a href="#">
+              <span class="image-wrap"><img src="assets/images/portfolio-05.png" alt="" onerror="this.src='assets/images/project-placeholder.svg'" /></span>
+              <h2 data-i18n="portfolio.iryna">Будинок Ірина</h2>
+            </a>
+          </article>
+          <article class="portfolio-card">
+            <a href="#">
+              <span class="image-wrap"><img src="assets/images/portfolio-06.png" alt="" onerror="this.src='assets/images/project-placeholder.svg'" /></span>
+              <h2 data-i18n="portfolio.ivan">Будинок Іван+</h2>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
